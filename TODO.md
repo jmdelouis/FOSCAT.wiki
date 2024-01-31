@@ -1,6 +1,0 @@
-* T006 : Compute column information or scat_cop_mapXX (FP)
-* T005 : Make comments inside most used classes (JMD)
-* T004 : add calc_var to scat(_cov)1D (JMD)
-* T003 : add .angle_fft() to compress angle information in [Cst,Cosine] (JMD)
-* T002 : check isomean computation (JMD)
-* T001 : add softmax likelihood regression (JMD)
