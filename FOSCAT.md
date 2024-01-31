@@ -1,6 +1,6 @@
-##FOSCAT Library - Class Documentation
+# FOSCAT Library - Class Documentation
 
-#CircSpline.py
+## CircSpline.py
 Class: CircSpline
 No description available.
 Method: __init__
@@ -13,7 +13,7 @@ Method: calculate
 Calculate circular spline values for a given x.
 
 
-#FoCUS.py
+## FoCUS.py
 Class: FoCUS
 No description available.
 Method: __init__
@@ -86,11 +86,11 @@ Method: plot_ww
 No description available.
 
 
-#GetGPUinfo.py
+## GetGPUinfo.py
 No classes found or file does not contain class definitions.
 
 
-#Spline1D.py
+## Spline1D.py
 Class: Spline1D
 No description available.
 Method: __init__
@@ -103,7 +103,7 @@ Method: calc_spline1d
 No description available.
 
 
-#Synthesis.py
+## Synthesis.py
 Class: Loss
 No description available.
 Method: __init__
@@ -136,7 +136,7 @@ Method: get_history
 No description available.
 
 
-#backend.py
+## backend.py
 Class: foscat_backend
 No description available.
 Method: __init__
@@ -231,7 +231,7 @@ Method: bk_cast
 No description available.
 
 
-#scat.py
+## scat.py
 Class: scat
 No description available.
 Method: __init__
@@ -362,7 +362,7 @@ Method: eval_fast
 No description available.
 
 
-#scat1D.py
+## scat1D.py
 Class: scat1D
 No description available.
 Method: __init__
@@ -493,7 +493,7 @@ Method: eval_fast
 No description available.
 
 
-scat2D.py
+## scat2D.py
 Class: scat2D
 No description available.
 Method: __init__
@@ -506,7 +506,7 @@ Method: __init__
 No description available.
 
 
-#scat_cov.py
+## scat_cov.py
 Class: scat_cov
 No description available.
 Method: __init__
@@ -661,7 +661,7 @@ Method: eval_fast
 No description available.
 
 
-#scat_cov1D.py
+## scat_cov1D.py
 Class: scat_cov1D
 No description available.
 Method: __init__
@@ -814,7 +814,7 @@ Method: eval_fast
 No description available.
 
 
-#scat_cov2D.py
+## scat_cov2D.py
 Class: scat_cov2D
 No description available.
 Method: __init__
@@ -827,7 +827,7 @@ Method: __init__
 No description available.
 
 
-scat_cov_map.py
+## scat_cov_map.py
 Class: scat_cov_map
 No description available.
 Method: __init__
@@ -840,7 +840,7 @@ Method: __init__
 No description available.
 
 
-#scat_cov_map2D.py
+## scat_cov_map2D.py
 Class: scat_cov_map
 No description available.
 Method: __init__
