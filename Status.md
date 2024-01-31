@@ -1,4 +1,5 @@
-# new
+# v3.0.5
+
 * https://github.com/jmdelouis/FOSCAT/wiki/Tasks#t002--check-isomean-computation-jmd
 * https://github.com/jmdelouis/FOSCAT/wiki/Tasks#t003--add-angle_fft-to-compress-angle-information-in-cstcosine-jmd
 
