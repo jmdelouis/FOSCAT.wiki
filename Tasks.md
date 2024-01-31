@@ -11,5 +11,6 @@
 eb4675d..199bc90  Debug complex
 ## T003 : add .angle_fft() to compress angle information in [Cst,Cosine] (JMD)
 199bc90..1d2daaf 
+d136cca..d4e82b7  Debug and tested with synthesis
 
 # To be done latter
