@@ -1,8 +1,8 @@
 # TODO
-* T011 : make possible .iso_mean().fft_ang()
-* T010 : check numpy mode
-* T009 : check pytorch mode
-* T008 : Remove gather (prep pytorch/numpy)
+* T011 : make possible .iso_mean().fft_ang() (JMD)
+* T010 : check numpy mode (JMD)
+* T009 : check pytorch mode (JMD)
+* T008 : Remove gather (prep pytorch/numpy) (JMD)
 * T007 : make 2D+1D scat and scat_cov (JMD)
 * T006 : Compute column information or scat_cop_mapXX (FP)
 * T005 : Make comments inside most used classes (JMD)
