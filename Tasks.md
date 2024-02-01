@@ -1,4 +1,5 @@
 # TODO
+* T013 : Flatten scat_cov_mapxx doe not work (JMD)
 * T012 : Make possible to use scat and scat_cov on a sphere subdomain (JMD)
 * T011 : make possible .iso_mean().fft_ang() (JMD)
 * T010 : check numpy mode (JMD)
