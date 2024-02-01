@@ -1,15 +1,19 @@
 # TODO
-## T007 : make 2D+1D scat and scat_cov (JMD)
-## T006 : Compute column information or scat_cop_mapXX (FP)
-## T005 : Make comments inside most used classes (JMD)
-## T004 : add calc_var to scat(_cov)1D (JMD)
-## T001 : add softmax likelihood regression (JMD)
+* T011 : make possible .iso_mean().fft_ang()
+* T010 : check numpy mode
+* T009 : check pytorch mode
+* T008 : Remove gather (prep pytorch/numpy)
+* T007 : make 2D+1D scat and scat_cov (JMD)
+* T006 : Compute column information or scat_cop_mapXX (FP)
+* T005 : Make comments inside most used classes (JMD)
+* T004 : add calc_var to scat(_cov)1D (JMD)
+* T001 : add softmax likelihood regression (JMD)
 
 # Done
-## T002 : check isomean computation (JMD)
+* T002 : check isomean computation (JMD)
 7195a97..eb4675d  main -> main
 eb4675d..199bc90  Debug complex
-## T003 : add .angle_fft() to compress angle information in [Cst,Cosine] (JMD)
+* T003 : add .angle_fft() to compress angle information in [Cst,Cosine] (JMD)
 199bc90..1d2daaf 
 d136cca..d4e82b7  Debug and tested with synthesis
 
