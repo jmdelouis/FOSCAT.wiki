@@ -1,9 +1,12 @@
 # futur
-* https://github.com/jmdelouis/FOSCAT/wiki/Tasks#t003--add-angle_fft-to-compress-angle-information-in-cstcosine-jmd
+
+# v3.0.6
+* T015
+* T003 (debug)
 
 # v3.0.5
-* https://github.com/jmdelouis/FOSCAT/wiki/Tasks#t002--check-isomean-computation-jmd
-* https://github.com/jmdelouis/FOSCAT/wiki/Tasks#t003--add-angle_fft-to-compress-angle-information-in-cstcosine-jmd
+* #t002
+* #t003
 
 # v3.0.4
 * add moments to scat.py and scat_cov.py
