@@ -10,7 +10,6 @@
 * T006 : Compute column information or scat_cop_mapXX (FP)
 * T005 : Make comments inside most used classes (JMD)
 * T004 : add calc_var to scat(_cov)1D (JMD)
-* T001 : add softmax likelihood regression (JMD)
 
 # Done
 * T002 : check isomean computation (JMD)
@@ -19,6 +18,7 @@ eb4675d..199bc90  Debug complex
 * T003 : add .angle_fft() to compress angle information in [Cst,Cosine] (JMD)
 199bc90..1d2daaf 
 d136cca..d4e82b7  Debug and tested with synthesis
+* T001 : add softmax likelihood regression (JMD) devenu T015
 * T015 : add Softmax class to provide learning facilities (JMD)
 6467c44..e6c7410  main -> main
 
