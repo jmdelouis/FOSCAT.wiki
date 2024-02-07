@@ -5,13 +5,13 @@
 * T011 : make possible .iso_mean().fft_ang() (JMD)
 * T010 : check numpy mode (JMD)
 * T009 : check pytorch mode (JMD)
-* T008 : Remove gather (prep pytorch/numpy) (JMD)
 * T007 : make 2D+1D scat and scat_cov (JMD)
 * T006 : Compute column information or scat_cop_mapXX (FP)
 * T005 : Make comments inside most used classes (JMD)
 * T004 : add calc_var to scat(_cov)1D (JMD)
 
 # Done
+* T008 : Remove gather (prep pytorch/numpy) (JMD) 07/02/2024
 * T002 : check isomean computation (JMD)
 7195a97..eb4675d  main -> main
 eb4675d..199bc90  Debug complex
