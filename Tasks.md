@@ -1,4 +1,5 @@
 # TODO
+* T016 : Change checkdense method en to_dense (JMD)
 * T014 : fft_ang pour scat_cov_mapxx (JMD)
 * T013 : Flatten scat_cov_mapxx doe not work (JMD)
 * T012 : Make possible to use scat and scat_cov on a sphere subdomain (JMD)
