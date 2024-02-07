@@ -1,4 +1,5 @@
 # TODO
+* T018 : clean detection complex faire une fonction de backend (JMD)
 * T017 : Clean scat_1d pour utiliser les memes nom de méthodes (JMD)
 * T016 : Change checkdense method en to_dense (JMD)
 * T014 : fft_ang pour scat_cov_mapxx (JMD)
