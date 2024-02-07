@@ -19,5 +19,7 @@ eb4675d..199bc90  Debug complex
 * T003 : add .angle_fft() to compress angle information in [Cst,Cosine] (JMD)
 199bc90..1d2daaf 
 d136cca..d4e82b7  Debug and tested with synthesis
+* T015 : add Softmax class to provide learning facilities (JMD)
+6467c44..e6c7410  main -> main
 
 # To be done latter
