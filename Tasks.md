@@ -1,12 +1,8 @@
 # TODO
-* T018 : clean detection complex faire une fonction de backend (JMD)
-* T017 : Clean scat_1d pour utiliser les memes nom de méthodes (JMD)
-* T016 : Change checkdense method en to_dense (JMD)
 * T014 : fft_ang pour scat_cov_mapxx (JMD)
 * T013 : Flatten scat_cov_mapxx doe not work (JMD)
 * T012 : Make possible to use scat and scat_cov on a sphere subdomain (JMD)
 * T011 : make possible .iso_mean().fft_ang() (JMD)
-* T010 : check numpy mode (JMD)
 * T009 : check pytorch mode (JMD)
 * T007 : make 2D+1D scat and scat_cov (JMD)
 * T006 : Compute column information or scat_cop_mapXX (FP)
@@ -14,6 +10,10 @@
 * T004 : add calc_var to scat(_cov)1D (JMD)
 
 # Done
+* T010 : check numpy mode (JMD) 08/02/2024
+* T016 : Change checkdense method en to_dense (JMD) 08/02/2024
+* T018 : clean detection complex faire une fonction de backend (JMD) 08/02/2024
+* T017 : Clean scat_1d pour utiliser les memes nom de méthodes (JMD) 08/02/2024
 * T008 : Remove gather (prep pytorch/numpy) (JMD) 07/02/2024
 * T002 : check isomean computation (JMD)
 7195a97..eb4675d  main -> main
