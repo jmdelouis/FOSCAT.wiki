@@ -8,6 +8,7 @@
 * T006 : Compute column information or scat_cop_mapXX (FP)
 * T005 : Make comments inside most used classes (JMD)
 * T004 : add calc_var to scat(_cov)1D (JMD)
+* T015 : Problem while having norient!=4 (JMD)
 
 # Done
 * T014 : fft_ang pour scat_cov_mapxx (JMD) 14/02/2024
